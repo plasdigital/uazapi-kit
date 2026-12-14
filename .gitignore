@@ -1,0 +1,8 @@
+# O token da instância dá poder de ler e enviar pelo seu WhatsApp. Nada de credencial no git.
+.env.local
+.env
+*.env
+!.env.exemplo
+node_modules/
+qrcode.png
+disparo-*.log
